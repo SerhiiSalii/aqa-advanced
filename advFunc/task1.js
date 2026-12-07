@@ -1,10 +1,8 @@
-function handleNum(num, callBackEven, callBackOdd) {
-    if (num === 0) {
-        console.log("Number is zero");
-    } else if (num % 2 === 0) {
-        callBackEven(num);
+function handleNum(num, callbackEven, callbackOdd) {
+    if (num % 2 === 0) {
+        callbackEven(num);
     } else {
-        callBackOdd(num);
+        callbackOdd(num);
     }
 }
 
