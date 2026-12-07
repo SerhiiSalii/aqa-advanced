@@ -1,25 +1,23 @@
 const numbers = [2, -5, 0, 7, -3, 0, 10, -8];
 
-const positiveCount = []
-const negativeCount = []
-const zeroCount = []
-
-
 function sortNums(array) {
-    for (number of array) {
+    let positiveCount = 0
+    let negativeCount = 0
+    let zeroCount = 0
+    for (const number of array) {
         if (typeof number !== "number") {
             console.log("It`s not a number")
         } else if (number === 0) {
-            zeroCount.push(number)
+            zeroCount++
         } else if (number > 0) {
-            positiveCount.push(number)
+            positiveCount++
         } else {
-            negativeCount.push(number)
+            negativeCount++
         }
     }
-    console.log(`Кількість позитивних чисел: ${positiveCount.length}`)
-    console.log(`Кількість негативних чисел: ${negativeCount.length}`)
-    console.log(`Кількість нульових чисел: ${zeroCount.length}`)
+    console.log(`Кількість позитивних чисел: ${positiveCount}`)
+    console.log(`Кількість негативних чисел: ${negativeCount}`)
+    console.log(`Кількість нульових чисел: ${zeroCount}`)
 }
 
 
