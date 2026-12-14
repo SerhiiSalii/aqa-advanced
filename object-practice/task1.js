@@ -1,8 +1,8 @@
-const student = {
-    firstName: "Max",
-    lastName: "Verstappen",
-    age: 25,
-    courses: ["Math", "Physics", "Chemistry"],
-}
+const student = {}
 
-console.log(student.age)
+student.firstName = "Max"
+student.lastName = "Verstappen"
+student.age = 25
+student.courses = ["Math", "Physics", "Chemistry"]
+
+console.log(student)
