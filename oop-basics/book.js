@@ -7,7 +7,6 @@ export class Book {
 
     printInfo() {
         console.log(`Title: ${this.title}`, `Author: ${this.author}`, `Year: ${this.year}`);
-        // console.log('-------------------')
     }
 
     get title() {
@@ -37,10 +36,10 @@ export class Book {
     }
 
     set year(newYear) {
-        if (typeof newYear !== 'number' || newYear < 0) {
-            throw new Error('Invalid year. Please enter a positive number.');
+        if (!Number.isInteger(newYear) || newYear < 0) {
+            throw new Error('Invalid year. Please enter a non-negative integer.');
         }
-        this._year = newYear;
+        this._year = newYear;   
     }
 
     static findOldestBook(books) {

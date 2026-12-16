@@ -12,8 +12,16 @@ const ebook4 = new EBook('To Kill a Mockingbird', 'Harper Lee', 1960, 'PDF');
 
 const books = [book1, book2, book3, book4, ebook1, ebook2, ebook3, ebook4];
 
+for (const book of books) {
+    book.printInfo();
+}
+
+console.log('---');
+
 const oldestBook = Book.findOldestBook(books);
 oldestBook.printInfo();
+
+console.log('---');
 
 const convertToEBook = EBook.bookToEBook(book1, 'EPUB');
 convertToEBook.printInfo();
